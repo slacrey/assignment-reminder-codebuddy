@@ -1,0 +1,97 @@
+.reminder-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-row label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.reminder-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  margin-bottom: 6px;
+}
+
+.reminder-item.disabled {
+  opacity: 0.5;
+  background: #f1f5f9;
+  border-color: var(--border);
+}
+
+.reminder-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.reminder-time {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.reminder-interval {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.reminder-last {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.reminder-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.btn-toggle {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #e2e8f0;
+  color: var(--text-secondary);
+}
+
+.btn-toggle.active {
+  background: var(--success);
+  color: white;
+}
+
+select {
+  background: white;
+}
+
+.btn-test {
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--primary);
+  color: white;
+}
+
+.btn-test:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

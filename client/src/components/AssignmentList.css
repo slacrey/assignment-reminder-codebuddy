@@ -1,0 +1,103 @@
+.assignment-list {
+  flex: 1;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.assignment-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  transition: background 0.2s;
+}
+
+.assignment-item.pending {
+  background: #fefce8;
+  border: 1px solid #fde68a;
+}
+
+.assignment-item.completed {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  opacity: 0.8;
+}
+
+.assignment-item.completed .assignment-title {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.assignment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.assignment-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.assignment-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.assignment-time {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.assignment-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.btn-success {
+  background: var(--success);
+  color: white;
+}
+
+.btn-success:hover {
+  background: #059669;
+}
+
+.btn-warning {
+  background: var(--warning);
+  color: white;
+}
+
+.btn-warning:hover {
+  background: #d97706;
+}
+
+.assignment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 40px;
+}
